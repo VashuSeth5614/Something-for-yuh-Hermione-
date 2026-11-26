@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Little Universe 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+
+  <!-- INTRO -->
+  <section id="intro" class="screen active">
+    <div class="intro-content">
+      <div class="moon">☾</div>
+      <p class="small-text">A universe made of little wonders</p>
+      <h1>Somewhere<br>Beyond The Stars</h1>
+      <p class="subtitle">There is a little world waiting for you...</p>
+      <button class="main-btn" onclick="enterUniverse()">
+        Enter My Universe ✨
+      </button>
+    </div>
+  </section>
+
+  <!-- HOME -->
+  <section id="home" class="screen">
+    <div class="home-content">
+      <p class="small-text">A special universe belongs to</p>
+      <h1 class="her-name">Hermione <span>💖</span></h1>
+      <p class="subtitle">
+        In a universe full of stars,<br>
+        some shine a little differently.
+      </p>
+
+      <div class="planet-row">
+        <button class="planet planet-one" onclick="openPlanet(0)">🌸</button>
+        <button class="planet planet-two" onclick="openPlanet(1)">🪐</button>
+        <button class="planet planet-three" onclick="openPlanet(2)">🌙</button>
+      </div>
+
+      <p class="hint">Choose a planet to discover something...</p>
+
+      <button class="main-btn" onclick="showScreen('secrets')">
+        Discover Secret Stars ⭐
+      </button>
+    </div>
+  </section>
+
+  <!-- PLANET POPUP -->
+  <div id="planetModal" class="modal">
+    <div class="modal-box">
+      <button class="close" onclick="closePlanet()">×</button>
+      <div id="planetEmoji" class="modal-emoji">🌸</div>
+      <h2 id="planetTitle">A Little Planet</h2>
+      <p id="planetMessage"></p>
+      <button class="main-btn" onclick="closePlanet()">Continue ✨</button>
+    </div>
+  </div>
+
+  <!-- SECRET STARS -->
+  <section id="secrets" class="screen">
+    <div class="section-content">
+      <p class="small-text">A few things hidden in the sky</p>
+      <h1>Secret Stars ⭐</h1>
+      <p class="subtitle">Tap every star. Each one has a little message.</p>
+
+      <div class="star-grid">
+        <button class="secret-star" onclick="revealStar(this, 0)">✦</button>
+        <button class="secret-star" onclick="revealStar(this, 1)">✦</button>
+        <button class="secret-star" onclick="revealStar(this, 2)">✦</button>
+        <button class="secret-star" onclick="revealStar(this, 3)">✦</button>
+      </div>
+
+      <p id="starMessage" class="star-message">
+        Your little surprises are waiting...
+      </p>
+
+      <button class="main-btn" onclick="showScreen('twist')">
+        Something is waiting... 👀
+      </button>
+    </div>
+  </section>
+
+  <!-- PLOT TWIST -->
+  <section id="twist" class="screen">
+    <div class="section-content">
+      <div class="mystery-icon">🔮</div>
+      <p class="small-text">Wait... one last discovery</p>
+      <h1>Something You Didn't Expect</h1>
+      <p class="subtitle">
+        You explored planets.<br>
+        You unlocked stars.<br>
+        But there's one secret left.
+      </p>
+
+      <button class="main-btn" onclick="revealTwist()">
+        Reveal The Secret 💫
+      </button>
+
+      <div id="twistMessage" class="hidden-message">
+        <h2>The real magic?</h2>
+        <p>
+          This entire little universe was created
+          just to remind one person that she
+          makes someone's world a little brighter.
+        </p>
+        <p>And that person is YOU, Hermione. 💖</p>
+        <button class="main-btn" onclick="showScreen('final')">
+          Open Your Final Surprise 🥹
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL MESSAGE -->
+  <section id="final" class="screen">
+    <div class="final-card">
+      <div class="final-heart">💗</div>
+      <p class="small-text">A message from Harshit</p>
+      <h1>Dear Hermione,</h1>
+
+      <p class="final-text">
+        I don't know how to describe how special
+        some people become in our lives.
+
+        <br><br>
+
+        But I know that meeting you has added
+        something beautiful to my little universe.
+
+        <br><br>
+
+        This website might be made of code,
+        stars and animations, but the feelings
+        behind it are real.
+
+        <br><br>
+
+        No matter how many stars exist in this universe,
+        I hope you always remember that you are
+        someone worth celebrating.
+
+        <br><br>
+
+        Thank you for being YOU. 💖
+      </p>
+
+      <h2 class="ending">You are my favourite little universe. ✨</h2>
+      <p class="signature">— Harshit</p>
+
+      <button class="main-btn" onclick="restartUniverse()">
+        Explore Again 🌌
+      </button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
